@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鋼鐵與中鋼日報 | 2026-12-20</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+            font-size: 18px;
+            line-height: 1.7;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding: 16px;
+            max-width: 100%;
+        }
+        .header { text-align: center; padding: 20px 0; margin-bottom: 16px; }
+        .header h1 { font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
+        .header .date { font-size: 16px; color: #64748b; }
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        .card h2 {
+            font-size: 20px; font-weight: 700; color: #0f172a;
+            margin-bottom: 12px; padding-bottom: 10px; border-bottom: 2px solid #e2e8f0;
+        }
+        .card h3 { font-size: 18px; font-weight: 600; color: #334155; margin-top: 14px; margin-bottom: 8px; }
+        .badge {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            font-size: 14px; font-weight: 600; margin-right: 6px; margin-bottom: 4px;
+        }
+        .badge-bullish { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+        .badge-bearish { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+        .badge-neutral { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+        .badge-mixed { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+        .badge-info { background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }
+        .badge-taiwan { background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 16px; }
+        .data-table th {
+            background: #f1f5f9; padding: 10px 8px; text-align: left;
+            font-weight: 600; border-bottom: 2px solid #e2e8f0;
+        }
+        .data-table td { padding: 10px 8px; border-bottom: 1px solid #f1f5f9; }
+        .data-table tr:last-child td { border-bottom: none; }
+        .highlight-up { color: #16a34a; font-weight: 600; }
+        .highlight-down { color: #dc2626; font-weight: 600; }
+        .highlight-bold { font-weight: 700; color: #0f172a; }
+        .source-link { font-size: 14px; color: #3b82f6; text-decoration: none; word-break: break-all; }
+        .source-link:hover { text-decoration: underline; }
+        .source-section {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #e2e8f0;
+            font-size: 15px; color: #64748b;
+        }
+        .source-section a { color: #3b82f6; text-decoration: none; word-break: break-all; }
+        .source-section a:hover { text-decoration: underline; }
+        .tag-date {
+            display: inline-block; background: #f1f5f9; color: #475569;
+            padding: 2px 8px; border-radius: 6px; font-size: 13px; margin-left: 6px;
+        }
+        .summary-box {
+            background: #f0f9ff; border-left: 4px solid #3b82f6;
+            padding: 14px 16px; border-radius: 0 10px 10px 0;
+            margin: 12px 0; font-size: 17px;
+        }
+        .tag-tw {
+            background: #fff7ed; border-left: 4px solid #fb923c;
+            padding: 12px 14px; border-radius: 0 10px 10px 0;
+            margin: 12px 0; font-size: 16px;
+        }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+        .grid-item { background: #f8fafc; border-radius: 10px; padding: 12px; border: 1px solid #e2e8f0; }
+        .grid-item .label { font-size: 14px; color: #64748b; margin-bottom: 4px; }
+        .grid-item .value { font-size: 20px; font-weight: 700; color: #0f172a; }
+        ul.compact { padding-left: 20px; margin: 8px 0; }
+        ul.compact li { margin-bottom: 8px; }
+        .dir-row { margin-top: 12px; }
+        @media (max-width: 480px) {
+            body { font-size: 18px; padding: 10px; }
+            .card { padding: 16px; }
+            .header h1 { font-size: 22px; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .data-table { font-size: 14px; }
+            .data-table th, .data-table td { padding: 8px 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🏭 鋼鐵與中鋼日報</h1>
+    <div class="date">2026年12月20日（週日）｜數據截至：12/18 收盤（12/19–20 為週末，無新交易日數據）</div>
+</div>
+
+<!-- 快速摘要 -->
+<div class="card">
+    <h2>📋 今日重點摘要</h2>
+    <div class="grid-2">
+        <div class="grid-item">
+            <div class="label">中鋼收盤（12/18）</div>
+            <div class="value highlight-up">17.50 <span style="font-size:14px">+2.34%・三大法人買超</span></div>
+        </div>
+        <div class="grid-item">
+            <div class="label">中國11月粗鋼（萬噸）</div>
+            <div class="value">6,788 <span style="font-size:14px" class="highlight-down">YoY -2.9%</span></div>
+        </div>
+        <div class="grid-item">
+            <div class="label">中國11月鋼材出口（萬噸）</div>
+            <div class="value highlight-up">1,072.2 <span style="font-size:14px">YoY +7.4%・年內新高</span></div>
+        </div>
+        <div class="grid-item">
+            <div class="label">中鋼11月營收（億元）</div>
+            <div class="value highlight-up">320.63 <span style="font-size:14px">YoY +26.4%・31個月新高</span></div>
+        </div>
+    </div>
+    <div class="summary-box">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-mixed">多空並存（偏多）</span>
+        中國需求端仍弱：1–11月房地產開發投資 <strong>-22.1%</strong>、11月單月新房銷售面積年減幅擴大至 <strong>-24.3%</strong>；中國內銷熱軋現貨與期貨偏弱震盪。但供給端中國<strong>實際減產明確</strong>（11月粗鋼 -2.9%）、鋼材出口創年內新高，原料鐵礦偏弱、煤焦漲價落地；中鋼 11月營收創31個月新高、1月/Q1盤價部分調漲、12/18 爆量三大法人買超——<strong>公司層面短線偏多，產業層面多空並存</strong>。
+    </div>
+</div>
+
+<!-- 1️⃣ 中國房地產與鋼材需求 -->
+<div class="card">
+    <h2>1️⃣ 中國房地產與鋼材需求</h2>
+    <span class="tag-date">國家統計局 12/15 公布（1–11月數據）</span>
+    <p style="margin-top:10px;">
+        <span class="badge badge-bearish">利空</span>
+        房地產投資與11月銷售降幅雙雙擴大，建築用鋼需求持續萎縮；唯一亮點是二手房網關面積成長。
+    </p>
+
+    <h3>最新數據（2026年1–11月累計，12/15發布）</h3>
+    <table class="data-table">
+        <tr><th>指標</th><th>1–11月</th><th>YoY</th><th>前值（1–10月）</th></tr>
+        <tr><td>房地產開發投資</td><td class="highlight-bold">60,761 億元</td><td class="highlight-down">-22.1%</td><td>-22.7%</td></tr>
+        <tr><td>房屋新開工面積</td><td>40,125 萬 m²</td><td class="highlight-down">-24.8%</td><td>-24.4%</td></tr>
+        <tr><td>房屋施工面積</td><td>570,679 萬 m²</td><td class="highlight-down">-13.0%</td><td>—</td></tr>
+        <tr><td>房屋竣工面積</td><td>28,475 萬 m²</td><td class="highlight-down">-27.7%</td><td>-26.6%</td></tr>
+        <tr><td>新建商品房銷售面積</td><td>66,377 萬 m²</td><td class="highlight-down">-14.6%</td><td>-13.7%</td></tr>
+        <tr><td>新建商品房銷售額</td><td>63,479 億元</td><td class="highlight-down">-14.7%</td><td>-14.3%</td></tr>
+        <tr><td>二手房交易網簽面積</td><td>74,689 萬 m²</td><td class="highlight-up">+11.7%</td><td>—</td></tr>
+        <tr><td>開發企業到位資金</td><td>65,999 億元</td><td class="highlight-down">-22.5%</td><td>—</td></tr>
+    </table>
+
+    <h3>11月單月變化（財信證券點評）</h3>
+    <ul class="compact">
+        <li>✔ 11月商品房銷售面積年減 <strong class="highlight-down">-24.3%</strong>（前月 -19.1%）、銷售金額年減 <strong class="highlight-down">-19.2%</strong>（前月 -18.6%），降幅均擴大。</li>
+        <li>✔ 11月銷售單價年增 +6.7%、月增 +0.8%，價格僅溫和修復，量縮仍是主調。</li>
+    </ul>
+
+    <h3>宏觀背景（國家統計局 12/15）</h3>
+    <ul class="compact">
+        <li>11月規模以上工業增加值年增 +4.6%（遜於預期）。</li>
+        <li>1–11月固定資產投資（不含農戶）年減約 -8.9%，其中基礎設施投資 -6.0%、製造業投資 -3.7%、房地產開發投資 -22.1%（經濟日報社引統計局；基建轉負需留意，若屬實則內需拖累面擴大）。</li>
+    </ul>
+
+    <h3>解讀</h3>
+    <ul class="compact">
+        <li><strong>✔ 數據：</strong>房地產仍是中國鋼需最大拖累——投資 -22.1%、新開工 -24.8%（螺紋鋼需求的先行指標）、到位資金 -22.5%，施工與竣工雙位數下滑，建築鋼需求短期看不到反轉訊號。</li>
+        <li><strong>✔ 結構亮點：</strong>二手房網簽 +11.7% 顯示需求持續移轉至存量屋；板材端由製造業／科技用鋼（AI、半導體、出口製造）支撐，「建築弱、製造強」結構延續。</li>
+        <li><strong>⚠ 預期：</strong>市場關注年終政策（地方結存限額專項債、「六張網」建設、PSL 降利率）能否托底基建投資；目前尚無確認的需求刺激落地。</li>
+    </ul>
+
+    <div class="tag-tw">
+        <strong>🇹🇼 對中鋼意涵：</strong>中國房市低迷主要透過「過剩產能低價外溢」影響亞洲鋼市競爭（中鋼自己也在11月出貨說明中點名此風險）；中鋼當前動能來自臺美 AI／半導體擴廠與美國基建、資料中心，對中國地產的直接暴露低。
+    </div>
+
+    <div class="dir-row">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-bearish">利空</span>
+        <span class="badge badge-info">結構亮點：二手房／製造業用鋼</span>
+    </div>
+    <div class="source-section">
+        來源：<a href="https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html" target="_blank">國家統計局（12/15）</a>・
+        <a href="https://www.cls.cn/detail/2562232" target="_blank">財聯社（12/15）</a>・
+        <a href="https://finance.sina.com.cn/roll/2026-12-18/doc-inkepaiq3224293.shtml" target="_blank">財信證券點評／新浪財經（12/18）</a>・
+        <a href="https://china.hket.com/article/4241265/" target="_blank">經濟日報社（12/15）</a>
+    </div>
+</div>
+
+<!-- 2️⃣ 中國粗鋼產量、出口與減產 -->
+<div class="card">
+    <h2>2️⃣ 中國粗鋼產量、鋼材出口與減產</h2>
+    <span class="tag-date">統計局 12/15・海關總署 12/8・中鋼協旬報</span>
+    <p style="margin-top:10px;">
+        <span class="badge badge-mixed">多空並存</span>
+        實際減產明確（11月粗鋼 -2.9%）且出口創年內新高，供給外流具支撐；但鋼廠庫存的近四年同期高位、中鋼協示警12月鋼價「震盪偏弱」，冬儲累庫是最大風險。
+    </p>
+
+    <h3>產量數據（國家統計局，12/15發布）</h3>
+    <table class="data-table">
+        <tr><th>指標</th><th>11月</th><th>YoY</th><th>1–11月累計</th><th>累計YoY</th></tr>
+        <tr><td>粗鋼產量（萬噸）</td><td class="highlight-bold">6,788</td><td class="highlight-down">-2.9%</td><td>86,401</td><td class="highlight-down">-3.1%</td></tr>
+        <tr><td>粗鋼日均產量（萬噸）</td><td>226.3</td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td>生鐵產量（萬噸）</td><td>6,129</td><td class="highlight-down">-2.0%</td><td>75,323</td><td class="highlight-down">-3.0%</td></tr>
+        <tr><td>鋼材產量（萬噸）</td><td>11,165</td><td class="highlight-down">-2.8%</td><td>128,364</td><td class="highlight-down">-2.5%</td></tr>
+    </table>
+
+    <h3>鋼材進出口（海關總署，12/8發布）</h3>
+    <table class="data-table">
+        <tr><th>指標</th><th>數值</th><th>變化</th></tr>
+        <tr><td>11月出口</td><td class="highlight-bold">1,072.2 萬噸</td><td class="highlight-up">YoY +7.4%、MoM +8.8%，年內單月新高 ✔</td></tr>
+        <tr><td>1–11月累計出口</td><td>10,621.7 萬噸</td><td>YoY -1.4%（降幅較1–10月 -2.3% 收窄）</td></tr>
+        <tr><td>11月出口均價</td><td>726.2 美元/噸</td><td>MoM +0.1%（1–11月均價 712.6 美元，YoY +2.5%）</td></tr>
+        <tr><td>11月淨出口</td><td>約 1,027 萬噸</td><td>YoY +8.3%（機構估算）</td></tr>
+    </table>
+
+    <h3>庫存與供給（週度／旬度）</h3>
+    <ul class="compact">
+        <li><strong>中鋼協（12月上旬旬報）：</strong>重點鋼企粗鋼日均產量 183.8 萬噸，旬環比 +0.5%（由降轉增）；重點鋼企鋼材庫存 1,602 萬噸，旬環比 +34 萬噸（+2.2%），<strong class="highlight-down">近四年歷史同期高位</strong>，企業庫存壓力大。</li>
+        <li><strong>Mysteel（12/11–12/17週）：</strong>五大品種總庫存 1,286 萬噸（週環比 -6.32 萬噸）；社會庫存 908.46 萬噸（-10.1 萬噸）、鋼廠庫存 377.54 萬噸（+3.78 萬噸，由降轉升）；週供應量 799.37 萬噸（-4.2 萬噸）、週消費量 805.69 萬噸（建材 -1.9%、板材 -0.9%）。</li>
+        <li><strong>Mysteel 247家鋼廠（12/18）：</strong>高爐開工率 77.94%，日均鐵水產量週環比 -2.31 萬噸。</li>
+        <li><strong>中鋼協（12/19）：</strong>預估12月國內鋼價整體「震盪偏弱運行」；1月為傳統累庫期，社會庫存由降轉升的拐點大概率於12月中下旬確認，冬儲接貨力度是關鍵。</li>
+    </ul>
+
+    <h3>減產三級區分（勿混寫）</h3>
+    <ul class="compact">
+        <li><strong>✔ 已執行的減產（數據事實）：</strong>1–11月粗鋼 -3.1%、11月單月 -2.9%，為數據兌現的減產（利潤驅動＋環保約束下被動收縮），非僅表態。</li>
+        <li><strong>⚠ 官方政策表態：</strong>「反內卷」產能治理為2026年行業主軸（9月工信部穩增長方案以來的方向），但<strong>12月尚無新的強制減產文件確認</strong>；且中鋼協12月上旬重點鋼企日產已旬環比回升（+0.5%），減產邊際力度有收斂跡象。</li>
+        <li><strong>⚠ 市場傳聞／預期：</strong>冬儲補庫與「下一階段限產加速」均屬預期，未落實前不得當成供給收縮事實。</li>
+    </ul>
+
+    <div class="tag-tw">
+        <strong>🇹🇼 對中鋼意涵：</strong>中國減產＋出口雙增＝中國鋼品外銷動強，東南亞等市場將持續面臨低價競爭（中鋼外銷區域之一）；但中國出口均價 726 美元仍低於歐美現貨，中高階板材訂單中鋼仍具相對優勢。
+    </div>
+
+    <div class="dir-row">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-mixed">多空並存</span>
+        <span class="badge badge-bullish">支撐：實際減產＋出口新高</span>
+        <span class="badge badge-bearish">壓力：鋼廠庫存四年新高＋淡季弱需求</span>
+    </div>
+    <div class="source-section">
+        來源：<a href="https://finance.sina.com.cn/money/future/indu/2026-12-15/doc-inkeermp2575706.shtml" target="_blank">蘭格鋼鐵網引國家統計局（12/15）</a>・
+        <a href="https://news.mysteel.com/a/26121717/4D8A11716A8EA893.html" target="_blank">Mysteel（12/17）</a>・
+        <a href="https://steel.smm.cn/news/13870/U5LJPDMJFVTFFZWO6MHHSSJQKPDJ76IT4FS4UXA" target="_blank">SMM引海關總署（12/11）</a>・
+        <a href="https://www.cctd.com.cn/show-18-258402-1.html" target="_blank">CCTD中國煤炭市場網（12/9）</a>・
+        <a href="https://news.steelhome.com/2026/12/17/n4814277.html" target="_blank">鋼之家引中鋼協（12/17）</a>・
+        <a href="https://news.mysteel.com/a/26121910/AC72492F7908CF4F.html" target="_blank">Mysteel引中鋼協（12/19）</a>・
+        <a href="https://news.mysteel.com/a/26121716/4790603EA2473457.html" target="_blank">Mysteel庫存週報（12/17）</a>
+    </div>
+</div>
+
+<!-- 3️⃣ 熱軋鋼捲 HRC 價格 -->
+<div class="card">
+    <h2>3️⃣ 熱軋鋼捲（HRC）價格</h2>
+    <span class="tag-date">Mysteel 12/18・上期所 12/18 收盤・中鋼盤價會議 12/4</span>
+    <p style="margin-top:10px;">
+        <span class="badge badge-neutral">中性（微偏弱）</span>
+        中國內銷現貨與期貨偏弱震盪（淡季＋鋼廠虧損）；但中美鋼價極大（美國HRC突破 1,500 美元/噸、近4年半新高），出口利差支撐中國出口量與全球報價結構。
+    </p>
+
+    <h3>中國現貨（12/18，Q235B 4.75×1500×C，含稅倉庫自提，人民幣/噸）</h3>
+    <table class="data-table">
+        <tr><th>市場</th><th>報價</th><th>較前日</th></tr>
+        <tr><td>全國均價</td><td class="highlight-bold">3,144</td><td class="highlight-down">-4</td></tr>
+        <tr><td>上海（鞍鋼普捲）</td><td class="highlight-bold">3,140</td><td class="highlight-down">-10（上週同期 3,150、同比 -10）</td></tr>
+        <tr><td>天津</td><td>3,030</td><td class="highlight-down">-10</td></tr>
+        <tr><td>瀋陽</td><td>3,010</td><td class="highlight-down">-10</td></tr>
+        <tr><td>樂從</td><td>3,170</td><td>0（持平）</td></tr>
+        <tr><td>武漢</td><td>3,190</td><td>0（持平）</td></tr>
+        <tr><td>成都</td><td>3,160</td><td>0（持平）</td></tr>
+        <tr><td>西安</td><td>3,080</td><td>0（持平）</td></tr>
+    </table>
+
+    <h3>期貨、出口與國際市場（不同口徑，不可直接互比）</h3>
+    <table class="data-table">
+        <tr><th>項目</th><th>價格</th><th>說明</th></tr>
+        <tr><td>SHFE熱捲期貨 2705</td><td class="highlight-bold">3,113 元/噸</td><td>12/18 收盤 -0.70%（12/17 曾 +0.29%）</td></tr>
+        <tr><td>中國熱捲出口 FOB</td><td class="highlight-bold">472 美元/噸</td><td>12/18，-2 美元</td></tr>
+        <tr><td>美國 HRC 流通行情</td><td class="highlight-up">&gt;1,500 美元/噸</td><td>中鋼 12/4 盤價會議表示，近4年半新高</td></tr>
+        <tr><td>歐洲 HRC</td><td>860–870 美元/噸</td><td>關稅配額、CBAM、能源成本、鋼廠減供支撐</td></tr>
+        <tr><td>越南和發 1月新盤</td><td>持平（越盾計價）</td><td>中鋼 12/4 表示，亞洲市場相對平穩</td></tr>
+    </table>
+    <p style="font-size:15px;color:#64748b;">※ 中國為含稅倉庫自提現貨（人民幣/噸）、美國／歐洲為當地流通行情（美元/噸）、出口為 FOB 報價——計價條件不同，僅供價差方向參考，不得直接比較結論。</p>
+
+    <h3>解讀</h3>
+    <ul class="compact">
+        <li><strong>短期：</strong>淡季需求走弱（週消費建材 -1.9%、板材 -0.9%）、鋼廠基本虧損，現貨弱勢整理；Mysteel 預估下週窄幅震盪。</li>
+        <li><strong>持續性：</strong>出口利差是結構性支撐——中國 FOB 472 美元 vs 美國 1,500+ 美元，驅動中國出口量創高（11月 1,072 萬噸），也間接支撐中國鋼價下檔空間；但中國低價鋼品同時加劇東南亞市場競爭。</li>
+    </ul>
+
+    <div class="tag-tw">
+        <strong>🇹🇼 對中鋼意涵：</strong>美國／歐洲高鋼價是中鋼外銷（中高階板材）的報價支撐；中國內銷鋼價若續跌，中鋼在東南亞、低階規格價格競爭壓力升高。中鋼12月盤價已全品項 +300 元、1月盤熱軋軋延料再漲，漲價對齊國際行情、與中國內銷弱勢脫鉤。
+    </div>
+
+    <div class="dir-row">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-neutral">中性（微偏弱）</span>
+        <span class="badge badge-info">出口利差支撐</span>
+    </div>
+    <div class="source-section">
+        來源：<a href="https://gc.mysteel.com/a/26121816/EF9AD379D93662A4.html" target="_blank">Mysteel熱捲日報（12/18）</a>・
+        <a href="https://rezha.mysteel.com/m/26121815/BD004C39E71F468E.html" target="_blank">Mysteel上海熱捲報價（12/18）</a>・
+        <a href="https://www.mysteel.com/" target="_blank">SHFE期價轉引自Mysteel黑色持倉日報（12/18）</a>・
+        <a href="https://www.cna.com.tw/news/afe/202612040232.aspx" target="_blank">中央社／中鋼盤價會議（12/4）</a>・
+        <a href="https://money.udn.com/money/story/5612/9920741" target="_blank">經濟日報（12/4）</a>
+    </div>
+</div>
+
+<!-- 4️⃣ 鐵礦砂、焦煤與焦炭 -->
+<div class="card">
+    <h2>4️⃣ 鐵礦砂、焦煤與焦炭</h2>
+    <span class="tag-date">Mysteel／SMM・12/17–18</span>
+    <p style="margin-top:10px;">
+        <span class="badge badge-mixed">多空並存</span>
+        鐵礦砂偏弱（港口庫存達2026年高點、鋼廠按需採購），焦煤／焦炭因年末供給收縮與漲價落地轉強；成本端分化，長流程鋼廠利潤續遭擠壓。
+    </p>
+
+    <h3>鐵礦砂（基準指數，12/18）</h3>
+    <table class="data-table">
+        <tr><th>項目</th><th>價格</th><th>變化</th></tr>
+        <tr><td>Mysteel 62%澳粉遠期現貨指數</td><td class="highlight-bold">88.7 美元/干噸</td><td class="highlight-down">-0.25（月均 91.42）</td></tr>
+        <tr><td>Mysteel 65%巴西粉遠期指數</td><td>100.3 美元/干噸</td><td>-0.05</td></tr>
+        <tr><td>SGX 鐵礦石主力合約</td><td>86.40 美元/噸</td><td class="highlight-down">週跌 -2.87%（12/10–12/17週，SMM）</td></tr>
+        <tr><td>大連所鐵礦石 2705</td><td>624 元/噸</td><td>-0.16%（12/18 收盤）</td></tr>
+        <tr><td>PB粉（日照港現貨）</td><td>638 元/濕噸</td><td>-1（12/18–19）</td></tr>
+        <tr><td>47港進口鐵礦庫存</td><td>—</td><td class="highlight-down">週增 +100.47 萬噸，達2026年高點</td></tr>
+    </table>
+
+    <h3>焦煤與焦炭（12/16–18）</h3>
+    <table class="data-table">
+        <tr><th>項目</th><th>價格</th><th>變化</th></tr>
+        <tr><td>臨汾高硫主焦煤（競拍成交）</td><td class="highlight-bold">1,967 元/噸</td><td class="highlight-up">+93（12/17，漲價集中）</td></tr>
+        <tr><td>甘其毛都口岸蒙5#原煤</td><td>1,518 元/噸</td><td>持平</td></tr>
+        <tr><td>Mysteel煉焦煤國產現貨綜合指數</td><td>1,939.8 點</td><td>+2.2（12/17）</td></tr>
+        <tr><td>大連所焦煤 2705</td><td>1,362 元/噸</td><td class="highlight-down">-2.61%（12/18 收盤，12/17曾 +2.62%）</td></tr>
+        <tr><td>焦炭一級冶金焦（現貨参考）</td><td>約 2,264 元/噸</td><td>持平（Mysteel，12/18）</td></tr>
+        <tr><td>焦炭準一級（乾熄，現貨参考）</td><td>約 2,153 元/噸</td><td>持平</td></tr>
+        <tr><td>焦炭漲價</td><td>第一輪 +50–55 元/噸</td><td class="highlight-up">自 12/16 起調漲並落地（SMM／Mysteel）</td></tr>
+    </table>
+
+    <h3>鋼廠利潤與供給反應</h3>
+    <ul class="compact">
+        <li><strong>✔ 數據：</strong>長流程螺紋鋼現貨利潤 12/17 達 <strong class="highlight-down">-83.18 元/噸</strong>（12/10 為 -56.17 元，虧損擴大）；熱捲鋼廠基本處於虧損狀態（Mysteel，12/17）。</li>
+        <li><strong>✔ 數據：</strong>247家鋼廠高爐開工率 77.94%、日均鐵水週環比 -2.31 萬噸——利潤擠壓下檢修／減產風險上升。</li>
+    </ul>
+
+    <h3>短期波動 vs 持續趨勢</h3>
+    <ul class="compact">
+        <li><strong>鐵礦砂（趨勢偏弱）：</strong>過剩格局未改——港口庫存升至高位、鋼廠按需採購、補庫以剛需分批為主；Mysteel 預估12月 62%澳粉於 90–97 美元區間震盪（目前 88.7 已低於區間下緣），反彈空間受限。</li>
+        <li><strong>煤焦（短期擾動偏強）：</strong>年末部分煤礦停產檢修、產地供給階段性收縮＋焦炭第一輪漲價落地，屬短期供給擾動；但礦山復產仍在推進、鋼廠鐵水絕對水位仍低，漲價延續性待觀察（期貨已提前回落：焦煤 2705 週跌 2.6%）。</li>
+    </ul>
+
+    <div class="tag-tw">
+        <strong>🇹🇼 對中鋼意涵：</strong>中鋼原料以長約進口鐵礦為主，中鋼盤價會議評估「鐵礦砂 90–95 美元、冶金煤 250–260 美元區間盤整，煉鋼成本維持高檔」。國際鐵價偏弱邊際有利中鋼成本，但台幣走弱抵消部分降幅；短線成本面中性略多。
+    </div>
+
+    <div class="dir-row">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-mixed">多空並存（鐵礦弱／煤焦強）</span>
+        <span class="badge badge-bearish">鋼廠利潤擠壓續</span>
+    </div>
+    <div class="source-section">
+        來源：<a href="https://list1.m.mysteel.com/zhishi/jjntksjgzst.html" target="_blank">Mysteel鐵礦石指數（12/18）</a>・
+        <a href="https://indexbox.io/zh-hant/blog/iron-ore-prices-slip-as-port-inventories-reach-a-2026-high" target="_blank">IndexBox／SMM鐵礦週報（12/10–17週）</a>・
+        <a href="https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemiyc3798230.shtml" target="_blank">光大期貨礦鋼煤焦日報／新浪財經（12/17）</a>・
+        <a href="https://tks.mysteel.com/a/26120114/92F2114F29D0E7F5.html" target="_blank">Mysteel鐵礦月析（12/1）</a>・
+        <a href="https://www.mysteel.com/" target="_blank">黑色系期價轉引自Mysteel黑色持倉日報（12/17–18）</a>
+    </div>
+</div>
+
+<!-- 5️⃣ 中鋼盤價、營收與公告 -->
+<div class="card">
+    <h2>5️⃣ 中鋼（2002）盤價、營收與營運公告</h2>
+    <span class="tag-date">營收公告 12/10・盤價會議 12/4・法說會 12/10・股價 12/18</span>
+    <p style="margin-top:10px;">
+        <span class="badge badge-bullish">利多（短線）</span>
+        11月營收創31個月新高、出貨重回百萬噸、1月／Q1盤價部分調漲、董座審慎樂觀看明年；12/18 爆量三大法人買超。惟獲利基期仍薄，中期看 Q4 獲利與中國需求。
+    </p>
+
+    <h3>11月營收與出貨（12/10公告，自結）</h3>
+    <table class="data-table">
+        <tr><th>項目</th><th>數值</th><th>變化</th></tr>
+        <tr><td>11月合併營收</td><td class="highlight-bold">320.63 億元</td><td class="highlight-up">MoM +0.07%、YoY +26.39%；31個月新高、連續3個月&gt;300億、連續8個月年增 ✔</td></tr>
+        <tr><td>1–11月累計營收</td><td>3,207.75 億元</td><td class="highlight-up">YoY +10%</td></tr>
+        <tr><td>11月集團出貨</td><td class="highlight-bold">101.4 萬噸</td><td class="highlight-up">MoM +3.3%（+3.2萬噸），今年單月次高、超越100萬噸目標</td></tr>
+        <tr><td>── 內銷</td><td>55.2 萬噸</td><td class="highlight-up">MoM +8.66%，較目標多2.4萬噸（AI／半導體擴廠、單軋廠美國訂單）</td></tr>
+        <tr><td>── 外銷</td><td>46.2 萬噸</td><td>較目標少1萬噸（船班調度）；美國301調查「稅率不疊加」使客戶觀望消退</td></tr>
+    </table>
+    <p style="font-size:15px;color:#64748b;">公司：中鋼 69.1 萬噸、中龍 32.3 萬噸。成長動能：臺灣AI／半導體擴廠＋美國基建與資料中心施工高峰＋供應鏈「去紅化」＋盤價漲價帶動回補庫存。</p>
+
+    <h3>盤價（12/4會議公布，新台幣／公噸）</h3>
+    <table class="data-table">
+        <tr><th>盤別</th><th>調漲項目</th><th>平盤項目</th></tr>
+        <tr><td>2027年1月月盤</td><td class="highlight-up">熱軋鋼捲（軋延料）+300</td><td>熱軋鋼板／捲一般料、冷軋一般料、電鍍鋅建材、熱浸鍍鋅建材／烤漆料</td></tr>
+        <tr><td>2027年Q1季盤</td><td class="highlight-up">抗指紋電鍍鋅 +300；熱浸鍍鋅（家電、電腦、其他料）+300；汽車料 +500</td><td>鋼板、棒線、熱軋／冷軋（中高碳等）、電磁鋼捲</td></tr>
+    </table>
+    <ul class="compact">
+        <li>漲價軌跡：11月盤5項 +900 元（10/5公布）→ 12月盤全品項 +300 元（11/5公布）→ 1月盤熱軋軋延料 +300 元（12/4公布），溫和連漲、以平高盤定調。</li>
+        <li>中鋼考量：下游客戶年末庫存規劃＋台幣貶值有利外銷接單，故漲幅節制。</li>
+    </ul>
+
+    <h3>股價與籌碼（12/18 收盤）</h3>
+    <table class="data-table">
+        <tr><th>項目</th><th>數值</th></tr>
+        <tr><td>收盤價</td><td class="highlight-bold">17.50 元（+0.40，+2.34%）</td></tr>
+        <tr><td>成交量</td><td>約 4.3 萬張（量比 1.42，20日均量 3.0 萬張）</td></tr>
+        <tr><td>三大法人</td><td class="highlight-up">同步買超（外資、投信、自營商均為買方）</td></tr>
+        <tr><td>市值／PBR／殖利率</td><td>約 2,754 億元／0.89／0.86%（52週區間 16.7–21.6 元；今年以來 -7.9%）</td></tr>
+        <tr><td>技術面</td><td>站上月線（20日線 17.38），季線（18.40）反壓仍未突破</td></tr>
+    </table>
+    <p style="font-size:15px;color:#64748b;">※ 中鋼近四季 EPS 過低，本益比失真，估值改以 PBR（0.89）觀察。</p>
+
+    <h3>管理層與公告重點</h3>
+    <ul class="compact">
+        <li><strong>12/10法說會：</strong>董座黃建智審慎樂觀看待明年鋼鐵景氣，預期整體表現「至少比今年好」；AI、能源、國防與基礎建設投資為需求支撐。</li>
+        <li><strong>12/4盤價會議評估：</strong>鐵礦砂 90–95 美元、冶金煤 250–260 美元區間盤整，煉鋼成本維持高檔；美國HRC突破 1,500 美元（4年半新高）、歐洲 860–870 美元；中國前10月粗鋼產量 -2.8%、鋼材出口 -2.3%；越南和發1月新盤持平。</li>
+        <li><strong>背景（11月揭露、前一期日報記錄）：</strong>Q3單季轉盈（EPS 0.07 元）、前9月累計淨利約 7.44 億元；前三季精緻鋼品銷售占比約 12.4%，高值化轉型為中期主軸。</li>
+        <li><strong>後續關注：</strong>12月營收依規定於 2027/1/10 前公布；Q4獲利與2027年展望以公告／法說會為準。</li>
+    </ul>
+
+    <div class="dir-row">
+        <strong>方向判斷：</strong>
+        <span class="badge badge-bullish">利多（短線：量增、價漲、營收新高、法人買超）</span>
+        <span class="badge badge-mixed">中期：獲利彈性待驗證</span>
+    </div>
+    <div class="source-section">
+        來源：<a href="https://news.cnyes.com/news/id/6689273" target="_blank">鉅亨網／中鋼自結（12/10）</a>・
+        <a href="https://pinview.com.tw/News/65624.html" target="_blank">品觀點／法說會（12/11）</a>・
+        <a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a3901bf1-355f-4809-9bb2-4eeebd31c190" target="_blank">MoneyDJ／11月出貨（12/2）</a>・
+        <a href="https://www.ctee.com.tw/news/20261201700928-430201" target="_blank">工商時報／出貨（12/1）</a>・
+        <a href="https://www.cna.com.tw/news/afe/202612040232.aspx" target="_blank">中央社／1月與Q1盤價（12/4）</a>・
+        <a href="https://ec.ltn.com.tw/article/breakingnews/5663034" target="_blank">自由時報／盤價（12/4）</a>・
+        <a href="https://app.storm.mg/article/11187929" target="_blank">風傳媒／盤價（12/4）</a>・
+        <a href="https://finance.yahoo.com/quote/2002.TW/history" target="_blank">Yahoo Finance（12/18）</a>・
+        <a href="https://toalpha.tw/stock/2002" target="_blank">ToAlpha籌碼（12/18）</a>・
+        <a href="https://winvest.tw/Stock/Symbol/Comment/2002" target="_blank">Win投資技術面（12/18）</a>
+    </div>
+</div>
+
+<!-- 📊 每日總結 -->
+<div class="card">
+    <h2>📊 每日總結</h2>
+
+    <h3>最新變化（最近24–72小時可靠數據）</h3>
+    <ul class="compact">
+        <li>中國11月粗鋼 6,788 萬噸（YoY -2.9%）、1–11月累計 -3.1%——統計局 12/15；11月鋼材出口 1,072.2 萬噸創年內新高（+7.4%）——海關總署 12/8。</li>
+        <li>中國1–11月房地產開發投資 -22.1%、11月單月銷售面積年減幅擴大至 -24.3%——統計局 12/15。</li>
+        <li>中鋼11月營收 320.63 億元創31個月新高（12/10）、11月出貨 101.4 萬噸、1月／Q1盤價部分調漲（12/4）；12/18 股價 +2.34% 收 17.50 元、三大法人買超。</li>
+        <li>原料：62%澳粉指數 88.7 美元偏弱、港口庫存2026年高點；焦炭第一輪漲價（+50–55元）落地；長流程螺紋現貨虧損擴大至 -83 元/噸。</li>
+    </ul>
+
+    <h3>供需判斷</h3>
+    <ul class="compact">
+        <li><strong>需求：</strong>中國建築鋼需持續萎縮（地產投資 -22.1%、新開工 -24.8%），製造業／科技鋼需（AI、半導體、出口製造）為主要支撐；中鋼的動能來自臺美AI／半導體擴廠與美國基建、資料中心，與中國地產下行脫鉤，但中國過剩產能外溢壓迫亞洲出口市價。</li>
+        <li><strong>供應：</strong>中國實際減產明確（1–11月粗鋼 -3.1%），惟中鋼協12月上旬重點鋼企日產旬環比回升 +0.5%，減產邊際收斂；鋼廠庫存 1,602 萬噸為近四年同期高位。</li>
+        <li><strong>庫存：</strong>社會庫存連續6旬下降，但鋼之家口徑總庫存仍高於去年同期；中鋼協示警12月中下旬為累庫拐點，冬儲接貨力度決定淡季價格。</li>
+        <li><strong>政策：</strong>尚無新增強制減產文件；「反內卷」產能治理、地方結存限額專項債與「六張網」建設為中期變數，年終政策力度待觀察。</li>
+    </ul>
+
+    <h3>價格與成本</h3>
+    <ul class="compact">
+        <li><strong>鋼價：</strong>中國內銷HRC偏弱震盪（全國均價 3,144 元、上海 3,140 元、期貨 -0.70%），中鋼協估12月「震盪偏弱」；美國HRC &gt;1,500 美元創4年半新高、歐洲 860–870 美元，中美／中歐價差極大。</li>
+        <li><strong>成本：</strong>鐵礦弱（88.7 美元）vs 煤焦強（臨汾競拍 +93 元、焦炭漲價落地），成本端分化；鋼廠利潤擠壓持續，檢修／減產風險上升，對鋼價中期具支撐。</li>
+        <li><strong>中鋼成本：</strong>國際原料（鐵礦 90–95 美元、冶金煤 250–260 美元）高檔盤整＋台幣偏弱 → 煉鋼成本仍高；但盤價連漲＋出貨規模效應，Q4營收面受支撐。</li>
+    </ul>
+
+    <h3>對中鋼的影響</h3>
+    <ul class="compact">
+        <li><strong>售價：</strong>1月月盤熱軋軋延料 +300、Q1汽車料 +500，溫和連漲；美／歐高鋼價撐外銷報價，中國低價競爭是東南亞市場風險。</li>
+        <li><strong>成本：</strong>國際鐵價偏弱邊際有利，但台幣走弱與冶金煤高檔抵銷，降幅有限。</li>
+        <li><strong>利潤：</strong>11月營收31個月新高、Q4出貨看向上（11月已達百萬噸），營收面明確；惟行業性鋼廠虧損、Q1盤價多數平盤，獲利彈性仍待12月營收（1/10前公布）與Q4財報驗證。</li>
+        <li><strong>營運展望：</strong>董座審慎樂觀看明年（AI、能源、國防、基建支撐）；高值化（精緻鋼品占比提升）為中期主軸。</li>
+    </ul>
+
+    <h3>方向判斷</h3>
+    <div class="summary-box" style="background:#eff6ff;border-left-color:#6366f1;">
+        <span class="badge badge-mixed">多空並存（偏多）</span>
+        <br><br>
+        <strong>利多因素：</strong><br>
+        • 中鋼營收／出貨創高、盤價連漲、12/18三大法人買超<br>
+        • 美／歐鋼價大漲提供外銷報價支撐（美國HRC 4年半新高）<br>
+        • 中國實際減產延續（粗鋼 -2.9%）＋出口結構改善<br>
+        • 鐵礦砂偏弱、中鋼長約成本邊際緩解<br><br>
+        <strong>利空因素：</strong><br>
+        • 中國地產深度下行（投資 -22.1%、11月銷售降幅擴大）<br>
+        • 中國內銷鋼價偏弱、社會／鋼廠庫存高、冬儲累庫風險<br>
+        • 行業鋼廠虧損擠壓、減產與貿易壁壘不確定<br>
+        • 台幣偏弱推高中鋼煉鋼成本<br><br>
+        <strong>綜合：</strong>短線（1–3月）中鋼基本面偏多（量增、價漲、營收新高）；產業層面多空並存。重點觀察：12月中下旬冬儲談判、中國年終政策力度、中鋼12月營收（2027/1/10前）與Q4獲利。
+    </div>
+    <p style="font-size:15px;color:#64748b;margin-top:10px;">※ 口徑聲明：中國現貨為含稅倉庫自提（人民幣/噸）、出口為FOB（美元/噸）、美／歐為當地流通行情（美元/噸），不同市場與計價條件之報價不可直接比較；Mysteel、中鋼協、鋼之家之庫存統計口徑不同，本文分別標註來源。</p>
+</div>
+
+<!-- 資料來源總表 -->
+<div class="card">
+    <h2>📚 全部資料日期與來源</h2>
+    <table class="data-table" style="font-size:15px;">
+        <tr><th>類別</th><th>數據期間</th><th>發布日期</th><th>來源</th></tr>
+        <tr><td>中國房地產／投資（1–11月）</td><td>2026年1–11月</td><td>2026/12/15</td><td><a href="https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html" target="_blank" class="source-link">國家統計局</a>、<a href="https://www.cls.cn/detail/2562232" target="_blank" class="source-link">財聯社</a></td></tr>
+        <tr><td>中國粗鋼／生鐵／鋼材產量（11月）</td><td>2026年11月</td><td>2026/12/15</td><td><a href="https://finance.sina.com.cn/money/future/indu/2026-12-15/doc-inkeermp2575706.shtml" target="_blank" class="source-link">蘭格鋼鐵網引統計局</a>、<a href="https://news.mysteel.com/a/26121717/4D8A11716A8EA893.html" target="_blank" class="source-link">Mysteel</a></td></tr>
+        <tr><td>中國鋼材進出口（11月）</td><td>2026年11月</td><td>2026/12/08</td><td><a href="https://steel.smm.cn/news/13870/U5LJPDMJFVTFFZWO6MHHSSJQKPDJ76IT4FS4UXA" target="_blank" class="source-link">SMM引海關總署</a>、<a href="https://news.mysteel.com/a/26120810/5EAE7FAB5D990536.html" target="_blank" class="source-link">Mysteel</a>、<a href="https://www.cctd.com.cn/show-18-258402-1.html" target="_blank" class="source-link">CCTD</a></td></tr>
+        <tr><td>中鋼協旬報／庫存（12月上旬）</td><td>2026/12上旬</td><td>2026/12/17–19</td><td><a href="https://news.steelhome.com/2026/12/17/n4814277.html" target="_blank" class="source-link">鋼之家引中鋼協</a>、<a href="https://news.mysteel.com/a/26121910/AC72492F7908CF4F.html" target="_blank" class="source-link">Mysteel引中鋼協</a></td></tr>
+        <tr><td>中國HRC現貨（主要城市）</td><td>2026/12/18</td><td>2026/12/18</td><td><a href="https://gc.mysteel.com/a/26121816/EF9AD379D93662A4.html" target="_blank" class="source-link">Mysteel熱捲日報</a>、<a href="https://rezha.mysteel.com/m/26121815/BD004C39E71F468E.html" target="_blank" class="source-link">Mysteel上海報價</a></td></tr>
+        <tr><td>SHFE熱捲期貨／黑色系期價</td><td>2026/12/17–18</td><td>2026/12/18</td><td>Mysteel黑色持倉日報（轉引自 <a href="https://www.mysteel.com/" target="_blank" class="source-link">Mysteel</a>）</td></tr>
+        <tr><td>美國／歐洲HRC、越南和發盤價</td><td>2026/12（中鋼評估）</td><td>2026/12/04</td><td><a href="https://www.cna.com.tw/news/afe/202612040232.aspx" target="_blank" class="source-link">中央社</a>、<a href="https://money.udn.com/money/story/5612/9920741" target="_blank" class="source-link">經濟日報</a></td></tr>
+        <tr><td>鐵礦石指數／港口庫存</td><td>2026/12/17–18</td><td>2026/12/18</td><td><a href="https://list1.m.mysteel.com/zhishi/jjntksjgzst.html" target="_blank" class="source-link">Mysteel</a>、<a href="https://indexbox.io/zh-hant/blog/iron-ore-prices-slip-as-port-inventories-reach-a-2026-high" target="_blank" class="source-link">IndexBox／SMM</a></td></tr>
+        <tr><td>焦煤／焦炭價格與漲價</td><td>2026/12/16–18</td><td>2026/12/17–18</td><td><a href="https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemiyc3798230.shtml" target="_blank" class="source-link">光大期貨／新浪財經</a>、<a href="https://indexbox.io/zh-hant/blog/iron-ore-prices-slip-as-port-inventories-reach-a-2026-high" target="_blank" class="source-link">SMM</a></td></tr>
+        <tr><td>鋼廠利潤（長流程螺紋）</td><td>2026/12/10–17</td><td>2026/12/17週</td><td><a href="https://indexbox.io/zh-hant/blog/iron-ore-prices-slip-as-port-inventories-reach-a-2026-high" target="_blank" class="source-link">SMM via IndexBox</a></td></tr>
+        <tr><td>中鋼11月營收／出貨</td><td>2026年11月</td><td>2026/12/01–10</td><td><a href="https://news.cnyes.com/news/id/6689273" target="_blank" class="source-link">鉅亨網</a>、<a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a3901bf1-355f-4809-9bb2-4eeebd31c190" target="_blank" class="source-link">MoneyDJ</a>、<a href="https://www.ctee.com.tw/news/20261201700928-430201" target="_blank" class="source-link">工商時報</a></td></tr>
+        <tr><td>中鋼2027年1月／Q1盤價</td><td>2026/12/04會議</td><td>2026/12/04</td><td><a href="https://www.cna.com.tw/news/afe/202612040232.aspx" target="_blank" class="source-link">中央社</a>、<a href="https://ec.ltn.com.tw/article/breakingnews/5663034" target="_blank" class="source-link">自由時報</a>、<a href="https://app.storm.mg/article/11187929" target="_blank" class="source-link">風傳媒</a></td></tr>
+        <tr><td>中鋼法說會（董座展望）</td><td>2026/12/10</td><td>2026/12/10–11</td><td><a href="https://pinview.com.tw/News/65624.html" target="_blank" class="source-link">品觀點</a></td></tr>
+        <tr><td>中鋼股價／籌碼／估值</td><td>2026/12/18</td><td>2026/12/18</td><td><a href="https://finance.yahoo.com/quote/2002.TW/history" target="_blank" class="source-link">Yahoo Finance</a>、<a href="https://toalpha.tw/stock/2002" target="_blank" class="source-link">ToAlpha</a>、<a href="https://winvest.tw/Stock/Symbol/Comment/2002" target="_blank" class="source-link">Win投資</a></td></tr>
+    </table>
+</div>
+
+<!-- 免責聲明 -->
+<div class="card" style="background:#fefce8;border-color:#fde68a;">
+    <h2 style="color:#92400e;">⚠️ 免責聲明</h2>
+    <p style="font-size:16px;color:#78716c;">本報告僅供資訊參考，不構成任何投資建議。所有數據來源為公開資訊，未經獨立核實。價格數據為發布時點快照，可能與即時報價有差異。報告日期為週末（12/20），交易與市場數據截至 12/18（最後交易日）；部分產業數據（中鋼協旬報、Mysteel週報）為最近可得期別，已各別標註。不同市場、規格與計價條件之報價不可直接比較。投資決策請諮詢專業財務顧問。</p>
+</div>
+
+<div style="text-align:center;padding:20px 0 30px;font-size:14px;color:#94a3b8;">
+    生成時間：2026-12-20 ｜ 鋼鐵與中鋼專題日報
+</div>
+
+</body>
+</html>
